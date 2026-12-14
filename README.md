@@ -18,9 +18,11 @@
 
 ### 第 1 步：装扩展
 
-在 VS Code 扩展面板搜索 **代码讲解助手**，点安装。
+**方式一（推荐）**：在 VS Code 扩展面板搜索 **代码讲解助手**，或直接打开：
 
-或者下载 `.vsix`：扩展面板右上角 `...` → **从 VSIX 安装**。
+<https://marketplace.visualstudio.com/items?itemName=KALMzzZ.hover-doc-zh>
+
+**方式二**：下载 [最新版 VSIX](https://github.com/kalvzzz/hover-doc-zh/releases/latest)，扩展面板右上角 `...` → **从 VSIX 安装**。
 
 装完第一次启动会弹提示，点「现在配置」直接进入第 2 步。
 
