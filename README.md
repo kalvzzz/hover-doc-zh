@@ -152,7 +152,7 @@ API Key 不对或没额度。`Ctrl+Shift+P` → `测试模型连接` 看具体�
 
 ## 反馈
 
-遇到问题或有建议，欢迎在 [Issues](https://github.com/your-name/hover-doc-zh/issues) 里提。
+遇到问题或有建议，欢迎在 [Issues](https://github.com/kalvzzz/hover-doc-zh/issues) 里提。
 
 ## 许可证
 
