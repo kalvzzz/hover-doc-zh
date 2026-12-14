@@ -3,6 +3,7 @@ test/**
 docs/**
 build-vsix.ps1
 PUBLISH.md
+.gitignore
 *.vsix
 node_modules/**
 .vscode-test/**
