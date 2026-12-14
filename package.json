@@ -3,7 +3,7 @@
   "displayName": "代码讲解助手 · AI 代码阅读助手",
   "description": "读不懂 AI 写的代码？选中任意代码按 Alt+Q，解释它是什么、用示例讲语法，并把当前这行代码翻成人话；选中一段代码直接翻译。需要配置一个 AI 模型（DeepSeek 等）才能使用。",
   "version": "1.2.1",
-  "publisher": "local",
+  "publisher": "KALMzzZ",
   "engines": {
     "vscode": "^1.85.0"
   },
