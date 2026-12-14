@@ -1,0 +1,9 @@
+.vscode/**
+test/**
+docs/**
+build-vsix.ps1
+PUBLISH.md
+*.vsix
+node_modules/**
+.vscode-test/**
+**/*.map

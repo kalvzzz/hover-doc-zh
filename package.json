@@ -1,0 +1,126 @@
+{
+  "name": "hover-doc-zh",
+  "displayName": "代码讲解助手 · AI 代码阅读助手",
+  "description": "读不懂 AI 写的代码？选中任意代码按 Alt+Q，解释它是什么、用示例讲语法，并把当前这行代码翻成人话；选中一段代码直接翻译。需要配置一个 AI 模型（DeepSeek 等）才能使用。",
+  "version": "1.2.1",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Education",
+    "Other"
+  ],
+  "keywords": [
+    "翻译",
+    "文档",
+    "解释",
+    "AI 代码",
+    "学习",
+    "translate",
+    "documentation",
+    "explain",
+    "hover",
+    "chinese"
+  ],
+  "icon": "icon.png",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-name/hover-doc-zh.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-name/hover-doc-zh/issues"
+  },
+  "homepage": "https://github.com/your-name/hover-doc-zh#readme",
+  "activationEvents": [
+    "onStartupFinished",
+    "onCommand:hoverDoc.explain",
+    "onCommand:hoverDoc.test",
+    "onCommand:hoverDoc.retry",
+    "onCommand:hoverDoc.clearCache",
+    "onCommand:hoverDoc.configure"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "hoverDoc.explain",
+        "title": "解释这段代码",
+        "category": "代码讲解"
+      },
+      {
+        "command": "hoverDoc.configure",
+        "title": "配置 API（必需）",
+        "category": "代码讲解"
+      },
+      {
+        "command": "hoverDoc.retry",
+        "title": "强制重新解释（忽略缓存）",
+        "category": "代码讲解"
+      },
+      {
+        "command": "hoverDoc.test",
+        "title": "测试模型连接",
+        "category": "代码讲解"
+      },
+      {
+        "command": "hoverDoc.clearCache",
+        "title": "清空缓存",
+        "category": "代码讲解"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "hoverDoc.explain",
+        "key": "alt+q",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "hoverDoc.retry",
+        "key": "alt+shift+q",
+        "when": "editorTextFocus"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "hoverDoc.explain",
+          "group": "navigation@9",
+          "when": "editorTextFocus"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "代码讲解助手",
+      "properties": {
+        "hoverDoc.enableExplain": {
+          "type": "boolean",
+          "default": true,
+          "description": "是否启用 AI 解释。关闭后只做机器翻译，不需要模型。"
+        },
+        "hoverDoc.baseUrl": {
+          "type": "string",
+          "default": "https://api.deepseek.com/v1",
+          "description": "OpenAI 兼容接口地址，要带 /v1。用命令「配置 API」会自动填好，一般不用手改。"
+        },
+        "hoverDoc.apiKey": {
+          "type": "string",
+          "default": "",
+          "description": "（兼容旧版本）API 密钥。推荐改用命令「配置 API」保存到系统密钥链，那里更安全。"
+        },
+        "hoverDoc.model": {
+          "type": "string",
+          "default": "deepseek-chat",
+          "description": "模型名，例如 deepseek-chat、qwen2.5:7b、gpt-4o-mini。"
+        },
+        "hoverDoc.maxChars": {
+          "type": "number",
+          "default": 6000,
+          "description": "送进模型的文档最大字符数，超长会截断（防止一次悬停消耗太多 token）。"
+        }
+      }
+    }
+  },
+  "preview": false
+}
